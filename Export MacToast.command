@@ -40,13 +40,16 @@ xcodebuild \
   ARCHS="arm64 x86_64" ONLY_ACTIVE_ARCH=NO \
   CODE_SIGN_IDENTITY="$SIGN_IDENTITY" CODE_SIGN_STYLE=Manual DEVELOPMENT_TEAM="" \
   SYMROOT="$BUILD" OBJROOT="$BUILD/obj" \
-  build | grep -E "error:|warning: .*deprecated|BUILD (SUCCEEDED|FAILED)" || true
+  build > "$ROOT/build.log" 2>&1 && BUILD_OK=1 || BUILD_OK=0
+grep -E "error:|BUILD (SUCCEEDED|FAILED)" "$ROOT/build.log" | sort -u || true
 
 APP_BUILT="$BUILD/Release/MacToast.app"
-if [[ ! -d "$APP_BUILT" ]]; then
+if [[ $BUILD_OK -ne 1 || ! -x "$APP_BUILT/Contents/MacOS/MacToast" ]]; then
+  echo "  Full log: $ROOT/build.log"
   echo "✗ Build failed. Open the project in Xcode to see the errors."
-  read -k1 "?Press any key to close…"; exit 1
+  [[ -t 0 ]] && read -k1 "?Press any key to close…"; exit 1
 fi
+rm -f "$ROOT/build.log"
 
 ditto "$APP_BUILT" "$OUT/MacToast.app"
 APP="$OUT/MacToast.app"
