@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.2" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 http://docs.oasis-open.org/xliff/v1.2/os/xliff-core-1.2-strict.xsd">
+  <file original="MacToast/Localizable.xcstrings" source-language="en" target-language="en" datatype="plaintext">
+    <header>
+      <tool tool-id="com.apple.dt.xcode" tool-name="Xcode" tool-version="26.3" build-num="17C529"/>
+    </header>
+    <body>
+      <trans-unit id="" xml:space="preserve">
+        <source/>
+        <target state="new"/>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Active + inactive, no shadow, perfect same size" xml:space="preserve">
+        <source>Active + inactive, no shadow, perfect same size</source>
+        <target state="new">Active + inactive, no shadow, perfect same size</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Active + inactive, smaller padded to match larger" xml:space="preserve">
+        <source>Active + inactive, smaller padded to match larger</source>
+        <target state="new">Active + inactive, smaller padded to match larger</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Active Screenshot" xml:space="preserve">
+        <source>Active Screenshot</source>
+        <target state="new">Active Screenshot</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Active Screenshot (No Shadow)" xml:space="preserve">
+        <source>Active Screenshot (No Shadow)</source>
+        <target state="new">Active Screenshot (No Shadow)</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Body" xml:space="preserve">
+        <source>Body</source>
+        <target state="new">Body</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Capture Both" xml:space="preserve">
+        <source>Capture Both</source>
+        <target state="new">Capture Both</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Capture Both (No Shadow)" xml:space="preserve">
+        <source>Capture Both (No Shadow)</source>
+        <target state="new">Capture Both (No Shadow)</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Change…" xml:space="preserve">
+        <source>Change…</source>
+        <target state="new">Change…</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Click Grant, then allow in System Preferences → Notifications." xml:space="preserve">
+        <source>Click Grant, then allow in System Preferences → Notifications.</source>
+        <target state="new">Click Grant, then allow in System Preferences → Notifications.</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Focuses window → coloured title bar + shadow" xml:space="preserve">
+        <source>Focuses window → coloured title bar + shadow</source>
+        <target state="new">Focuses window → coloured title bar + shadow</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Focuses window → coloured title bar, no shadow" xml:space="preserve">
+        <source>Focuses window → coloured title bar, no shadow</source>
+        <target state="new">Focuses window → coloured title bar, no shadow</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Grant" xml:space="preserve">
+        <source>Grant</source>
+        <target state="new">Grant</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Inactive Screenshot" xml:space="preserve">
+        <source>Inactive Screenshot</source>
+        <target state="new">Inactive Screenshot</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Inactive Screenshot (No Shadow)" xml:space="preserve">
+        <source>Inactive Screenshot (No Shadow)</source>
+        <target state="new">Inactive Screenshot (No Shadow)</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Notification Permission Required" xml:space="preserve">
+        <source>Notification Permission Required</source>
+        <target state="new">Notification Permission Required</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Open Screenshots Folder" xml:space="preserve">
+        <source>Open Screenshots Folder</source>
+        <target state="new">Open Screenshots Folder</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Play notification sound" xml:space="preserve">
+        <source>Play notification sound</source>
+        <target state="new">Play notification sound</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Refresh window list" xml:space="preserve">
+        <source>Refresh window list</source>
+        <target state="new">Refresh window list</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Repeat  %lld×" xml:space="preserve">
+        <source>Repeat  %lld×</source>
+        <target state="new">Repeat  %lld×</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Send Notification%@" xml:space="preserve">
+        <source>Send Notification%@</source>
+        <target state="new">Send Notification%@</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Show in Finder" xml:space="preserve">
+        <source>Show in Finder</source>
+        <target state="new">Show in Finder</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Stays in background → grey title bar + shadow" xml:space="preserve">
+        <source>Stays in background → grey title bar + shadow</source>
+        <target state="new">Stays in background → grey title bar + shadow</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Stays in background → grey title bar, no shadow" xml:space="preserve">
+        <source>Stays in background → grey title bar, no shadow</source>
+        <target state="new">Stays in background → grey title bar, no shadow</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="now" xml:space="preserve">
+        <source>now</source>
+        <target state="new">now</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="— Select a window —" xml:space="preserve">
+        <source>— Select a window —</source>
+        <target state="new">— Select a window —</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="⌃B" xml:space="preserve">
+        <source>⌃B</source>
+        <target state="new">⌃B</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="⌃⇧B" xml:space="preserve">
+        <source>⌃⇧B</source>
+        <target state="new">⌃⇧B</target>
+        <note/>
+      </trans-unit>
+    </body>
+  </file>
+  <file original="MacToast/MacToast-InfoPlist.xcstrings" source-language="en" target-language="en" datatype="plaintext">
+    <header>
+      <tool tool-id="com.apple.dt.xcode" tool-name="Xcode" tool-version="26.3" build-num="17C529"/>
+    </header>
+    <body>
+      <trans-unit id="CFBundleName" xml:space="preserve">
+        <source>MacToast</source>
+        <target state="new">MacToast</target>
+        <note>Bundle name</note>
+      </trans-unit>
+      <trans-unit id="NSHumanReadableCopyright" xml:space="preserve">
+        <source/>
+        <target state="new"/>
+        <note>Copyright (human-readable)</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

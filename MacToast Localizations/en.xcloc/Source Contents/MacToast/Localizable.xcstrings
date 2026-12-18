@@ -1,0 +1,90 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "" : {
+
+    },
+    "— Select a window —" : {
+
+    },
+    "⌃⇧B" : {
+
+    },
+    "⌃B" : {
+
+    },
+    "Active + inactive, no shadow, perfect same size" : {
+
+    },
+    "Active + inactive, smaller padded to match larger" : {
+
+    },
+    "Active Screenshot" : {
+
+    },
+    "Active Screenshot (No Shadow)" : {
+
+    },
+    "Body" : {
+
+    },
+    "Capture Both" : {
+
+    },
+    "Capture Both (No Shadow)" : {
+
+    },
+    "Change…" : {
+
+    },
+    "Click Grant, then allow in System Preferences → Notifications." : {
+
+    },
+    "Focuses window → coloured title bar + shadow" : {
+
+    },
+    "Focuses window → coloured title bar, no shadow" : {
+
+    },
+    "Grant" : {
+
+    },
+    "Inactive Screenshot" : {
+
+    },
+    "Inactive Screenshot (No Shadow)" : {
+
+    },
+    "Notification Permission Required" : {
+
+    },
+    "now" : {
+
+    },
+    "Open Screenshots Folder" : {
+
+    },
+    "Play notification sound" : {
+
+    },
+    "Refresh window list" : {
+
+    },
+    "Repeat  %lld×" : {
+
+    },
+    "Send Notification%@" : {
+
+    },
+    "Show in Finder" : {
+
+    },
+    "Stays in background → grey title bar + shadow" : {
+
+    },
+    "Stays in background → grey title bar, no shadow" : {
+
+    }
+  },
+  "version" : "1.1"
+}
